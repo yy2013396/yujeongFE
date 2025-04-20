@@ -2,22 +2,8 @@
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=0,0,255,255&height=380&section=header&text=안녕하세요,%20전유정%20입니다%20%20😊&fontSize=40&fontColor=ffffff&animation=twinkling&reversal=true" alt="Header" />
 
 ## 😀 About Me
-<p>안녕하세요, 가치 있는 일이라면 노력을 아끼지 않는 FE 개발자, 전유정입니다.</p>
+<p>안녕하세요, 가치 있는 일이라면 노력을 아끼지 않는 개발자입니다.</p>
 
-## 💻 Experience
-<ul> 
- 
-    <li>[한국핀테크지원센터] 2023 핀테크 인턴십 코스 4기 교육생 (2022.03 ~ 2023.01)</li> 
-    <li>[IT 연합동아리 코테이토] 부회장, 부원 (2022.07 ~ 2023.07)</li> 
-</ul>
-
-## 📚 Certification
-<ul> 
-    <li>정보처리기사</li> 
-    <li>SQLD</li> 
-    <li>ADSP</li> 
-
-</ul>
 
 ## ⚙️ Tech Stack
 <div style="display: flex; justify-content: center; gap: 10px;">
