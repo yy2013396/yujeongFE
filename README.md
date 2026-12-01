@@ -1,16 +1,17 @@
-![header](https://capsule-render.vercel.app/api?type=soft&color=EADBC8&height=150&section=header&text=Yujeong's%20Github%20🌱&fontSize=32&fontColor=ffffff&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=soft&color=F3E7DD&height=150&section=header&text=Yujeong%20Jeon&fontSize=34&fontColor=5F5753&animation=fadeIn&desc=Web%20Developer%&descSize=15&descAlignY=65)
 
 # 👩🏻‍💻 Yujeong Jeon
 
-**Web Developer**  
+**Web Developer**
+
 `React` `TypeScript` `Java` `Spring Boot`
 
-> 🌱 화면부터 API, 데이터 흐름까지 서비스 전체를 이해하고  
+> 화면부터 API, 데이터 흐름까지 서비스 전체를 이해하고,  
 > 더 안정적이고 유지보수하기 좋은 방향으로 개선하는 개발자를 지향합니다.
 
 ---
 
-## About Me
+## About
 
 🌿 프론트엔드와 백엔드를 함께 경험하며 **서비스 전체의 흐름을 이해하는 개발**을 좋아합니다.  
 🔍 기존 코드를 먼저 파악하고, **더 읽기 쉽고 유지보수하기 좋은 구조로 개선**하려 합니다.  
@@ -23,7 +24,7 @@
 | Period | Organization | Role |
 | --- | --- | --- |
 | 2025.05 - 2025.08 | **KDB산업은행** | 코어금융부 · 글로벌개발팀 |
-| 2025.01 - 2025.02 | **IBK기업은행** | 신탁부 청년인턴 |
+| 2025.01 - 2025.02 | **IBK기업은행** | 신탁부 · 청년인턴 |
 | 2023.09 - 2023.12 | **핀테크 스타트업** | Web Developer Intern |
 
 ---
@@ -31,7 +32,7 @@
 ## 🏆 Awards
 
 | Year | Award | Result |
-| --- | --- | --- |
+| :---: | --- | :---: |
 | 2026 | 신한 슈퍼SOL 보험탭 활성화 프로젝트 | **우수상** |
 | 2024 | 제3회 신한금융그룹 빅데이터 해커톤 | **우수상** |
 | 2023 | 2023 핀테크 해커톤 | **우수상** |
@@ -45,7 +46,7 @@
 ### Sookmyung Women's University
 
 **Business Administration**  
-**IT Engineering · Double Major**
+IT Engineering · Double Major
 
 ---
 
@@ -59,8 +60,6 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Backend
 
@@ -88,11 +87,10 @@
 
 ### AI & Data
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![BERT](https://img.shields.io/badge/BERT-FF6F00?style=flat-square)
 ![LLM](https://img.shields.io/badge/LLM-412991?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-6366F1?style=flat-square)
-![Vector DB](https://img.shields.io/badge/Vector%20DB-111827?style=flat-square)
+![Vector DB](https://img.shields.io/badge/Vector%20DB-374151?style=flat-square)
 
 ### Tools
 
