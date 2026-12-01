@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=soft&color=gradient&height=150&section=header&text=Yujeong's%20Github%20🌱&fontSize=32&fontColor=ffffff&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=soft&color=EADBC8&height=150&section=header&text=Yujeong's%20Github%20🌱&fontSize=32&fontColor=ffffff&animation=fadeIn)
 
 # 👩🏻‍💻 Yujeong Jeon
 
