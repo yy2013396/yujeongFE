@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=soft&color=F3E7DD&height=150&section=header&text=Yujeong%20Jeon&fontSize=34&fontColor=5F5753&animation=fadeIn&desc=Web%20Developer%&descSize=15&descAlignY=65)
+![header](https://capsule-render.vercel.app/api?type=soft&color=F3E7DD&height=150&section=header&text=Yujeong%20Jeon&fontSize=34&fontColor=5F5753&animation=fadeIn&desc=Web%20Developer%20%C2%B7%20React%20%C2%B7%20Spring%20Boot&descSize=15&descAlignY=65)
 
 # 👩🏻‍💻 Yujeong Jeon
 
